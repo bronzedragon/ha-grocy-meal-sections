@@ -1,5 +1,7 @@
 # Grocy Meal Sections — Home Assistant custom integration
 
+<img src="custom_components/grocy_meal_sections/brand/icon.png" alt="Grocy Meal Sections icon" width="128" height="128">
+
 This integration queries:
 
 `/api/objects/meal_plan_sections`
@@ -64,8 +66,8 @@ python -m pytest -v
 
 Validation workflows: [Hassfest](https://github.com/bronzedragon/ha-grocy-meal-sections/actions/workflows/hassfest.yaml), [HACS](https://github.com/bronzedragon/ha-grocy-meal-sections/actions/workflows/hacs.yaml), [Tests](https://github.com/bronzedragon/ha-grocy-meal-sections/actions/workflows/tests.yaml).
 
-The HACS brand check is temporarily excluded pending v0.1.2.
+The integration includes local brand images for Home Assistant 2026.3 and newer. Older versions of Home Assistant and some HACS frontend versions may display a placeholder.
 
 ## Version
 
-0.1.1
+0.1.2
