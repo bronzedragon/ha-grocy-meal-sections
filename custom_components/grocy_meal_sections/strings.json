@@ -1,0 +1,43 @@
+{
+  "title": "Grocy Meal Sections",
+  "config": {
+    "step": {
+      "user": {
+        "title": "Connect to Grocy",
+        "description": "Creates one sensor for every named Grocy meal-plan section and uses the section's time_info as the sensor state.",
+        "data": {
+          "base_url": "Grocy base URL",
+          "api_key": "Grocy API key",
+          "scan_interval": "Polling interval"
+        },
+        "data_description": {
+          "base_url": "For the Home Assistant Grocy add-on, the internal URL is normally http://a0d7b954-grocy.",
+          "scan_interval": "How often Home Assistant queries meal_plan_sections, in seconds."
+        }
+      },
+      "reconfigure": {
+        "title": "Reconfigure Grocy connection",
+        "data": {
+          "base_url": "Grocy base URL",
+          "api_key": "Grocy API key",
+          "scan_interval": "Polling interval"
+        }
+      },
+      "reauth_confirm": {
+        "title": "Update Grocy API key",
+        "description": "Grocy rejected the configured API key. Enter a valid key.",
+        "data": {
+          "api_key": "Grocy API key"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Unable to connect to Grocy.",
+      "invalid_auth": "Grocy rejected the API key.",
+      "invalid_response": "Grocy returned an unexpected response."
+    },
+    "abort": {
+      "reauth_successful": "Grocy API authentication was updated successfully."
+    }
+  }
+}

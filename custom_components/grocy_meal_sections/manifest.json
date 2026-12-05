@@ -1,0 +1,11 @@
+{
+  "domain": "grocy_meal_sections",
+  "name": "Grocy Meal Sections",
+  "version": "0.1.0",
+  "config_flow": true,
+  "single_config_entry": true,
+  "integration_type": "service",
+  "iot_class": "local_polling",
+  "requirements": [],
+  "codeowners": []
+}
