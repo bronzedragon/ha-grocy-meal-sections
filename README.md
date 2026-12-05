@@ -47,6 +47,25 @@ Then restart Home Assistant.
 - A rejected API key triggers Home Assistant's reauthentication flow.
 - Connection URL, API key, and poll interval can be changed through **Reconfigure**.
 
+## HACS / Marketplace
+
+Add this repository as a custom integration repository using `https://github.com/bronzedragon/ha-grocy-meal-sections`. Restart Home Assistant after installation. Catalog inclusion is not yet requested.
+
+## Development
+
+See [ROADMAP.md](ROADMAP.md) and [CHANGELOG.md](CHANGELOG.md).
+
+The test suite uses Python 3.14 and the pinned Home Assistant test dependencies:
+
+```bash
+python -m pip install -r requirements-test.txt
+python -m pytest -v
+```
+
+Validation workflows: [Hassfest](https://github.com/bronzedragon/ha-grocy-meal-sections/actions/workflows/hassfest.yaml), [HACS](https://github.com/bronzedragon/ha-grocy-meal-sections/actions/workflows/hacs.yaml), [Tests](https://github.com/bronzedragon/ha-grocy-meal-sections/actions/workflows/tests.yaml).
+
+The HACS brand check is temporarily excluded pending v0.1.2.
+
 ## Version
 
-0.1.0
+0.1.1

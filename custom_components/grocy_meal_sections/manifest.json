@@ -1,11 +1,15 @@
 {
   "domain": "grocy_meal_sections",
   "name": "Grocy Meal Sections",
-  "version": "0.1.0",
+  "codeowners": [
+    "@bronzedragon"
+  ],
   "config_flow": true,
-  "single_config_entry": true,
+  "documentation": "https://github.com/bronzedragon/ha-grocy-meal-sections",
   "integration_type": "service",
   "iot_class": "local_polling",
+  "issue_tracker": "https://github.com/bronzedragon/ha-grocy-meal-sections/issues",
   "requirements": [],
-  "codeowners": []
+  "single_config_entry": true,
+  "version": "0.1.1"
 }
